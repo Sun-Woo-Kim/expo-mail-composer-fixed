@@ -1,5 +1,5 @@
 {
-  "name": "expo-mail-composer-fixed",
+  "name": "expo-mail-composer",
   "version": "14.1.6",
   "description": "Provides an API to compose mails using OS specific UI - Fixed duplicate plist entries issue",
   "main": "build/MailComposer.js",

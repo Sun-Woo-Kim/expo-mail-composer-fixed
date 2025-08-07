@@ -1,4 +1,4 @@
-# @sunwoo/expo-mail-composer-fixed
+# @sunwoo/expo-mail-composer
 
 A fixed version of expo-mail-composer that resolves duplicate plist entries during `expo prebuild`.
 
@@ -18,13 +18,13 @@ This fork fixes the issue by filtering out existing mail client URL schemes befo
 ## Installation
 
 ```bash
-npm install @sunwoo/expo-mail-composer-fixed
+npm install @sunwoo/expo-mail-composer
 ```
 
 or
 
 ```bash
-yarn add @sunwoo/expo-mail-composer-fixed
+yarn add @sunwoo/expo-mail-composer
 ```
 
 ## Usage
@@ -32,7 +32,7 @@ yarn add @sunwoo/expo-mail-composer-fixed
 Use exactly the same as the original expo-mail-composer:
 
 ```javascript
-import * as MailComposer from '@sunwoo/expo-mail-composer-fixed';
+import * as MailComposer from "@sunwoo/expo-mail-composer";
 
 // ... rest of your code remains the same
 ```
@@ -43,8 +43,12 @@ The fix was applied to the config plugin in `plugin/src/withMailComposer.ts`:
 
 ```typescript
 // Before adding mail client URLs, filter out any existing ones
-const filteredExistingSchemes = existingSchemes.filter(scheme => !mailClientURLs.includes(scheme));
-const newSchemes = [...new Set([...filteredExistingSchemes, ...mailClientURLs])];
+const filteredExistingSchemes = existingSchemes.filter(
+  (scheme) => !mailClientURLs.includes(scheme)
+);
+const newSchemes = [
+  ...new Set([...filteredExistingSchemes, ...mailClientURLs]),
+];
 ```
 
 This ensures clean prebuild runs every time, without duplicate plist entries.
