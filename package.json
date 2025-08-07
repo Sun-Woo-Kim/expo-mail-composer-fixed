@@ -1,0 +1,37 @@
+{
+  "name": "expo-mail-composer-fixed",
+  "version": "14.1.6",
+  "description": "Provides an API to compose mails using OS specific UI - Fixed duplicate plist entries issue",
+  "main": "build/MailComposer.js",
+  "types": "build/MailComposer.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "echo 'Build already completed'",
+    "clean": "echo 'Clean not needed'",
+    "prepublishOnly": "echo 'Ready to publish'"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "mail",
+    "composer",
+    "fixed",
+    "prebuild",
+    "plist",
+    "duplicate"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/expo/expo.git",
+    "directory": "packages/expo-mail-composer"
+  },
+  "bugs": {
+    "url": "https://github.com/expo/expo/issues"
+  },
+  "author": "secondearth",
+  "license": "MIT",
+  "homepage": "https://docs.expo.dev/versions/latest/sdk/mail-composer/",
+  "peerDependencies": {
+    "expo": "*"
+  }
+}
